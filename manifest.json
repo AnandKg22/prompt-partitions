@@ -1,0 +1,830 @@
+{
+  "version": "3.0.0",
+  "app_name": "PromptForge AI Studio (Partitioned Edition)",
+  "cdn_base_url": "https://raw.githubusercontent.com/AnandKg22/prompt-partitions/main/partitions/",
+  "total_prompts": 645474,
+  "total_chunks": 135,
+  "avg_chunk_size_mb": 1.91,
+  "total_dataset_size_mb": 257.89,
+  "seed_records_count": 1260,
+  "seed_file": "core_seed.json",
+  "seed_size_kb": 514.4,
+  "categories": [
+    {
+      "id": "Character_Concept",
+      "slug": "character",
+      "name": "Character Concept",
+      "icon": "user",
+      "total_records": 404349,
+      "chunks_count": 81,
+      "chunks": [
+        {
+          "file": "character_1.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "character_2.json",
+          "count": 5000,
+          "size_mb": 2.02
+        },
+        {
+          "file": "character_3.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "character_4.json",
+          "count": 5000,
+          "size_mb": 2.06
+        },
+        {
+          "file": "character_5.json",
+          "count": 5000,
+          "size_mb": 2.02
+        },
+        {
+          "file": "character_6.json",
+          "count": 5000,
+          "size_mb": 2.07
+        },
+        {
+          "file": "character_7.json",
+          "count": 5000,
+          "size_mb": 1.99
+        },
+        {
+          "file": "character_8.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "character_9.json",
+          "count": 5000,
+          "size_mb": 2.08
+        },
+        {
+          "file": "character_10.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "character_11.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "character_12.json",
+          "count": 5000,
+          "size_mb": 2.0
+        },
+        {
+          "file": "character_13.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "character_14.json",
+          "count": 5000,
+          "size_mb": 2.02
+        },
+        {
+          "file": "character_15.json",
+          "count": 5000,
+          "size_mb": 1.99
+        },
+        {
+          "file": "character_16.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "character_17.json",
+          "count": 5000,
+          "size_mb": 2.02
+        },
+        {
+          "file": "character_18.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "character_19.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_20.json",
+          "count": 5000,
+          "size_mb": 2.07
+        },
+        {
+          "file": "character_21.json",
+          "count": 5000,
+          "size_mb": 1.96
+        },
+        {
+          "file": "character_22.json",
+          "count": 5000,
+          "size_mb": 2.07
+        },
+        {
+          "file": "character_23.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_24.json",
+          "count": 5000,
+          "size_mb": 1.99
+        },
+        {
+          "file": "character_25.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "character_26.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "character_27.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_28.json",
+          "count": 5000,
+          "size_mb": 2.0
+        },
+        {
+          "file": "character_29.json",
+          "count": 5000,
+          "size_mb": 2.07
+        },
+        {
+          "file": "character_30.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "character_31.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "character_32.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_33.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_34.json",
+          "count": 5000,
+          "size_mb": 1.98
+        },
+        {
+          "file": "character_35.json",
+          "count": 5000,
+          "size_mb": 1.99
+        },
+        {
+          "file": "character_36.json",
+          "count": 5000,
+          "size_mb": 2.0
+        },
+        {
+          "file": "character_37.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "character_38.json",
+          "count": 5000,
+          "size_mb": 1.97
+        },
+        {
+          "file": "character_39.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_40.json",
+          "count": 5000,
+          "size_mb": 2.1
+        },
+        {
+          "file": "character_41.json",
+          "count": 5000,
+          "size_mb": 2.07
+        },
+        {
+          "file": "character_42.json",
+          "count": 5000,
+          "size_mb": 2.02
+        },
+        {
+          "file": "character_43.json",
+          "count": 5000,
+          "size_mb": 2.06
+        },
+        {
+          "file": "character_44.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "character_45.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "character_46.json",
+          "count": 5000,
+          "size_mb": 2.12
+        },
+        {
+          "file": "character_47.json",
+          "count": 5000,
+          "size_mb": 2.06
+        },
+        {
+          "file": "character_48.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "character_49.json",
+          "count": 5000,
+          "size_mb": 2.1
+        },
+        {
+          "file": "character_50.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "character_51.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_52.json",
+          "count": 5000,
+          "size_mb": 2.02
+        },
+        {
+          "file": "character_53.json",
+          "count": 5000,
+          "size_mb": 2.0
+        },
+        {
+          "file": "character_54.json",
+          "count": 5000,
+          "size_mb": 1.95
+        },
+        {
+          "file": "character_55.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "character_56.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_57.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_58.json",
+          "count": 5000,
+          "size_mb": 2.02
+        },
+        {
+          "file": "character_59.json",
+          "count": 5000,
+          "size_mb": 1.95
+        },
+        {
+          "file": "character_60.json",
+          "count": 5000,
+          "size_mb": 2.0
+        },
+        {
+          "file": "character_61.json",
+          "count": 5000,
+          "size_mb": 2.02
+        },
+        {
+          "file": "character_62.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_63.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "character_64.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_65.json",
+          "count": 5000,
+          "size_mb": 2.07
+        },
+        {
+          "file": "character_66.json",
+          "count": 5000,
+          "size_mb": 2.07
+        },
+        {
+          "file": "character_67.json",
+          "count": 5000,
+          "size_mb": 1.99
+        },
+        {
+          "file": "character_68.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "character_69.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "character_70.json",
+          "count": 5000,
+          "size_mb": 1.99
+        },
+        {
+          "file": "character_71.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "character_72.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_73.json",
+          "count": 5000,
+          "size_mb": 2.11
+        },
+        {
+          "file": "character_74.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "character_75.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_76.json",
+          "count": 5000,
+          "size_mb": 1.99
+        },
+        {
+          "file": "character_77.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "character_78.json",
+          "count": 5000,
+          "size_mb": 2.0
+        },
+        {
+          "file": "character_79.json",
+          "count": 5000,
+          "size_mb": 2.08
+        },
+        {
+          "file": "character_80.json",
+          "count": 5000,
+          "size_mb": 2.02
+        },
+        {
+          "file": "character_81.json",
+          "count": 4349,
+          "size_mb": 1.74
+        }
+      ]
+    },
+    {
+      "id": "Fantasy_SciFi",
+      "slug": "fantasy",
+      "name": "Fantasy & Sci-Fi",
+      "icon": "rocket",
+      "total_records": 74168,
+      "chunks_count": 15,
+      "chunks": [
+        {
+          "file": "fantasy_1.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "fantasy_2.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "fantasy_3.json",
+          "count": 5000,
+          "size_mb": 1.97
+        },
+        {
+          "file": "fantasy_4.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "fantasy_5.json",
+          "count": 5000,
+          "size_mb": 1.99
+        },
+        {
+          "file": "fantasy_6.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "fantasy_7.json",
+          "count": 5000,
+          "size_mb": 1.96
+        },
+        {
+          "file": "fantasy_8.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "fantasy_9.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "fantasy_10.json",
+          "count": 5000,
+          "size_mb": 1.98
+        },
+        {
+          "file": "fantasy_11.json",
+          "count": 5000,
+          "size_mb": 1.99
+        },
+        {
+          "file": "fantasy_12.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "fantasy_13.json",
+          "count": 5000,
+          "size_mb": 1.98
+        },
+        {
+          "file": "fantasy_14.json",
+          "count": 5000,
+          "size_mb": 2.01
+        },
+        {
+          "file": "fantasy_15.json",
+          "count": 4168,
+          "size_mb": 1.67
+        }
+      ]
+    },
+    {
+      "id": "UI_UX_Design",
+      "slug": "uiux",
+      "name": "UI / UX Design",
+      "icon": "layout",
+      "total_records": 57286,
+      "chunks_count": 12,
+      "chunks": [
+        {
+          "file": "uiux_1.json",
+          "count": 5000,
+          "size_mb": 1.76
+        },
+        {
+          "file": "uiux_2.json",
+          "count": 5000,
+          "size_mb": 1.75
+        },
+        {
+          "file": "uiux_3.json",
+          "count": 5000,
+          "size_mb": 1.75
+        },
+        {
+          "file": "uiux_4.json",
+          "count": 5000,
+          "size_mb": 1.74
+        },
+        {
+          "file": "uiux_5.json",
+          "count": 5000,
+          "size_mb": 1.74
+        },
+        {
+          "file": "uiux_6.json",
+          "count": 5000,
+          "size_mb": 1.75
+        },
+        {
+          "file": "uiux_7.json",
+          "count": 5000,
+          "size_mb": 1.76
+        },
+        {
+          "file": "uiux_8.json",
+          "count": 5000,
+          "size_mb": 1.74
+        },
+        {
+          "file": "uiux_9.json",
+          "count": 5000,
+          "size_mb": 1.75
+        },
+        {
+          "file": "uiux_10.json",
+          "count": 5000,
+          "size_mb": 1.76
+        },
+        {
+          "file": "uiux_11.json",
+          "count": 5000,
+          "size_mb": 1.75
+        },
+        {
+          "file": "uiux_12.json",
+          "count": 2286,
+          "size_mb": 0.8
+        }
+      ]
+    },
+    {
+      "id": "Landscape_Nature",
+      "slug": "landscape",
+      "name": "Landscape & Nature",
+      "icon": "mountain",
+      "total_records": 34493,
+      "chunks_count": 7,
+      "chunks": [
+        {
+          "file": "landscape_1.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "landscape_2.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "landscape_3.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "landscape_4.json",
+          "count": 5000,
+          "size_mb": 2.07
+        },
+        {
+          "file": "landscape_5.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "landscape_6.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "landscape_7.json",
+          "count": 4493,
+          "size_mb": 1.85
+        }
+      ]
+    },
+    {
+      "id": "Photorealism",
+      "slug": "photo",
+      "name": "Photorealism",
+      "icon": "camera",
+      "total_records": 18514,
+      "chunks_count": 4,
+      "chunks": [
+        {
+          "file": "photo_1.json",
+          "count": 5000,
+          "size_mb": 2.06
+        },
+        {
+          "file": "photo_2.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "photo_3.json",
+          "count": 5000,
+          "size_mb": 2.05
+        },
+        {
+          "file": "photo_4.json",
+          "count": 3514,
+          "size_mb": 1.43
+        }
+      ]
+    },
+    {
+      "id": "Horror_DarkArt",
+      "slug": "horror",
+      "name": "Horror & Dark Art",
+      "icon": "skull",
+      "total_records": 17149,
+      "chunks_count": 4,
+      "chunks": [
+        {
+          "file": "horror_1.json",
+          "count": 5000,
+          "size_mb": 1.96
+        },
+        {
+          "file": "horror_2.json",
+          "count": 5000,
+          "size_mb": 1.97
+        },
+        {
+          "file": "horror_3.json",
+          "count": 5000,
+          "size_mb": 1.95
+        },
+        {
+          "file": "horror_4.json",
+          "count": 2149,
+          "size_mb": 0.84
+        }
+      ]
+    },
+    {
+      "id": "Architecture",
+      "slug": "architecture",
+      "name": "Architecture & Interiors",
+      "icon": "building",
+      "total_records": 14097,
+      "chunks_count": 3,
+      "chunks": [
+        {
+          "file": "architecture_1.json",
+          "count": 5000,
+          "size_mb": 2.03
+        },
+        {
+          "file": "architecture_2.json",
+          "count": 5000,
+          "size_mb": 2.04
+        },
+        {
+          "file": "architecture_3.json",
+          "count": 4097,
+          "size_mb": 1.66
+        }
+      ]
+    },
+    {
+      "id": "Animals_Wildlife",
+      "slug": "animals",
+      "name": "Animals & Wildlife",
+      "icon": "paw",
+      "total_records": 13317,
+      "chunks_count": 3,
+      "chunks": [
+        {
+          "file": "animals_1.json",
+          "count": 5000,
+          "size_mb": 1.88
+        },
+        {
+          "file": "animals_2.json",
+          "count": 5000,
+          "size_mb": 1.88
+        },
+        {
+          "file": "animals_3.json",
+          "count": 3317,
+          "size_mb": 1.25
+        }
+      ]
+    },
+    {
+      "id": "Abstract_Patterns",
+      "slug": "abstract",
+      "name": "Abstract & Patterns",
+      "icon": "palette",
+      "total_records": 4098,
+      "chunks_count": 1,
+      "chunks": [
+        {
+          "file": "abstract_1.json",
+          "count": 4098,
+          "size_mb": 1.63
+        }
+      ]
+    },
+    {
+      "id": "Vehicles_Transportation",
+      "slug": "vehicles",
+      "name": "Vehicles & Transport",
+      "icon": "car",
+      "total_records": 4021,
+      "chunks_count": 1,
+      "chunks": [
+        {
+          "file": "vehicles_1.json",
+          "count": 4021,
+          "size_mb": 1.63
+        }
+      ]
+    },
+    {
+      "id": "Food_Beverage",
+      "slug": "food",
+      "name": "Food & Beverage",
+      "icon": "coffee",
+      "total_records": 2978,
+      "chunks_count": 1,
+      "chunks": [
+        {
+          "file": "food_1.json",
+          "count": 2978,
+          "size_mb": 1.23
+        }
+      ]
+    },
+    {
+      "id": "Game_Assets",
+      "slug": "game_assets",
+      "name": "Game Assets",
+      "icon": "gamepad-2",
+      "total_records": 578,
+      "chunks_count": 1,
+      "chunks": [
+        {
+          "file": "game_assets_1.json",
+          "count": 578,
+          "size_mb": 0.21
+        }
+      ]
+    },
+    {
+      "id": "Typography_Logos",
+      "slug": "typography",
+      "name": "Typography & Logos",
+      "icon": "type",
+      "total_records": 335,
+      "chunks_count": 1,
+      "chunks": [
+        {
+          "file": "typography_1.json",
+          "count": 335,
+          "size_mb": 0.13
+        }
+      ]
+    },
+    {
+      "id": "Product_Ecommerce",
+      "slug": "product",
+      "name": "Product & E-Commerce",
+      "icon": "package",
+      "total_records": 91,
+      "chunks_count": 1,
+      "chunks": [
+        {
+          "file": "product_1.json",
+          "count": 91,
+          "size_mb": 0.03
+        }
+      ]
+    }
+  ],
+  "generation_time_seconds": 18.68
+}
